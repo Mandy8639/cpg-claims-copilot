@@ -1,0 +1,854 @@
+{
+ "documents": [
+  {
+   "id": "DOC-01",
+   "title": "BrightPeak Toothpaste Product Dossier",
+   "category": "product_dossier",
+   "brand": "BrightPeak",
+   "text": "BrightPeak toothpaste contains sodium fluoride at 0.24 percent concentration for cavity protection. The formula includes hydrated silica as a gentle abrasive for stain removal. BrightPeak toothpaste is recommended for twice daily brushing in adults and children over six years. The product is manufactured in a facility certified to ISO 22716 cosmetic GMP standards."
+  },
+  {
+   "id": "DOC-02",
+   "title": "BrightPeak Whitening Claim Substantiation File",
+   "category": "claims_substantiation",
+   "brand": "BrightPeak",
+   "text": "A 12-week consumer perception study of 214 participants substantiates the claim that BrightPeak visibly whitens teeth in 14 days. Instrumental shade measurement showed a mean improvement of 1.8 shade units after two weeks of twice-daily use. The claim 'visibly whiter teeth in 14 days' is approved for packaging use in the substantiation file dated March 2026. The claim 'whitens teeth permanently' is NOT substantiated and must not be used."
+  },
+  {
+   "id": "DOC-03",
+   "title": "BrightPeak Sensitivity Claim Review",
+   "category": "claims_substantiation",
+   "brand": "BrightPeak",
+   "text": "The sensitivity claim for BrightPeak Sensitive variant is supported by a potassium nitrate formulation at 5 percent. Clinical review found reduced dentinal sensitivity after four weeks in 68 percent of study participants. The claim 'reduces sensitivity in 4 weeks' is substantiated for the Sensitive variant only. No sensitivity claim is substantiated for the regular BrightPeak variant."
+  },
+  {
+   "id": "DOC-04",
+   "title": "PureLather Soap Product Dossier",
+   "category": "product_dossier",
+   "brand": "PureLather",
+   "text": "PureLather bar soap is a plant-derived cleansing bar with a pH of 5.5 matched to skin surface pH. The formula contains shea butter at 8 percent and glycerin at 6 percent for moisturisation. PureLather soap is dermatologist tested on 52 volunteers with no reported irritation over 21 days. The bar is free from parabens and synthetic dyes."
+  },
+  {
+   "id": "DOC-05",
+   "title": "PureLather Antibacterial Claim Assessment",
+   "category": "claims_substantiation",
+   "brand": "PureLather",
+   "text": "Laboratory testing showed PureLather reduces surface bacteria on skin by 92 percent in a standard wash test. The claim 'kills 99.9 percent of germs' is NOT substantiated for PureLather and must not appear on packaging. The claim 'helps wash away bacteria' is substantiated based on the wash test results. Any antibacterial efficacy percentage claim requires a new substantiation study before use."
+  },
+  {
+   "id": "DOC-06",
+   "title": "GlowMend Skincare Serum Dossier",
+   "category": "product_dossier",
+   "brand": "GlowMend",
+   "text": "GlowMend vitamin C serum contains 12 percent stabilised ascorbic acid and 2 percent niacinamide. The serum is formulated at pH 3.5 for stability of the active ingredients. GlowMend serum should be applied once daily in the morning before sunscreen. The product has a shelf life of 24 months unopened when stored below 25 degrees Celsius."
+  },
+  {
+   "id": "DOC-07",
+   "title": "GlowMend Brightening Claim Substantiation",
+   "category": "claims_substantiation",
+   "brand": "GlowMend",
+   "text": "An 8-week clinical grading study of 96 participants substantiates the claim that GlowMend improves skin brightness in 8 weeks. Expert grading showed a statistically significant improvement in radiance scores at week eight. The claim 'erases wrinkles' is NOT substantiated for GlowMend and is prohibited in advertising. Hydration claims require the separate corneometry study referenced in file GM-HYD-04."
+  },
+  {
+   "id": "DOC-08",
+   "title": "Regulatory Note: Fluoride Labelling Requirements",
+   "category": "regulatory",
+   "brand": "general",
+   "text": "Toothpaste containing fluoride must carry a warning to keep out of reach of children under six years. Labels must state the fluoride concentration in parts per million on the principal display panel. Regulatory guidance requires a poison control contact statement on all fluoride toothpaste sold in the United States. Marketing claims for fluoride toothpaste must not imply disease treatment beyond cavity prevention."
+  },
+  {
+   "id": "DOC-09",
+   "title": "Regulatory Note: Cosmetic Claims Policy",
+   "category": "regulatory",
+   "brand": "general",
+   "text": "Cosmetic products must not claim to treat, cure, or prevent disease under the internal claims policy aligned to FDA guidance. Every marketing claim must have a substantiation file on record before publication. Claims must be approved by the regulatory review board before appearing on packaging or advertising. Unsubstantiated comparative claims against competitor products are prohibited by policy."
+  },
+  {
+   "id": "DOC-10",
+   "title": "Internal Policy: Claim Publication Approval Workflow",
+   "category": "policy",
+   "brand": "general",
+   "text": "New marketing claims enter a pending state when submitted by an analyst. Only an approver or admin role may approve or reject a pending claim. A claim publishes exactly once after approval and the publication is recorded in the audit log. Rejected claims return to the analyst with the rejection reason and cannot be published."
+  },
+  {
+   "id": "DOC-11",
+   "title": "FreshMint Mouthwash Dossier",
+   "category": "product_dossier",
+   "brand": "FreshMint",
+   "text": "FreshMint mouthwash is an alcohol-free daily rinse containing cetylpyridinium chloride at 0.07 percent. The rinse is indicated for freshening breath and reducing plaque bacteria between brushings. FreshMint mouthwash should be used for 30 seconds twice daily after brushing. The product is suitable for adults and children over twelve years."
+  },
+  {
+   "id": "DOC-12",
+   "title": "FreshMint Freshness Claim Substantiation",
+   "category": "claims_substantiation",
+   "brand": "FreshMint",
+   "text": "A breath odour panel study substantiates the claim that FreshMint keeps breath fresh for up to 12 hours. Panellists rated breath freshness at 12 hours significantly better than the control rinse. The claim 'prevents gum disease' is NOT substantiated for FreshMint and must not be used. The 12-hour freshness claim applies only when the rinse is used as directed twice daily."
+  },
+  {
+   "id": "DOC-13",
+   "title": "SilkRoot Shampoo Dossier",
+   "category": "product_dossier",
+   "brand": "SilkRoot",
+   "text": "SilkRoot shampoo is a sulfate-free cleansing formula with argan oil and panthenol. The shampoo is formulated for colour-treated hair and is safe for daily use. SilkRoot shampoo reduced hair breakage by 31 percent in an instrumental combing test versus a standard shampoo. The product contains no silicones and is packaged in 100 percent recycled plastic."
+  },
+  {
+   "id": "DOC-14",
+   "title": "Sustainability Claims Guidance Note",
+   "category": "policy",
+   "brand": "general",
+   "text": "Environmental claims must state the specific basis, such as recycled content percentage, rather than general terms like eco-friendly. SilkRoot packaging carries a substantiated claim of 100 percent recycled plastic content. Carbon neutral claims require third-party certification on file before use. General green claims without a specific substantiated basis are prohibited by the sustainability guidance."
+  }
+ ],
+ "chunks": [
+  {
+   "chunk_id": "DOC-01-c0",
+   "doc_id": "DOC-01",
+   "title": "BrightPeak Toothpaste Product Dossier",
+   "brand": "BrightPeak",
+   "category": "product_dossier",
+   "text": "BrightPeak toothpaste contains sodium fluoride at 0.24 percent concentration for cavity protection. The formula includes hydrated silica as a gentle abrasive for stain removal."
+  },
+  {
+   "chunk_id": "DOC-01-c1",
+   "doc_id": "DOC-01",
+   "title": "BrightPeak Toothpaste Product Dossier",
+   "brand": "BrightPeak",
+   "category": "product_dossier",
+   "text": "BrightPeak toothpaste is recommended for twice daily brushing in adults and children over six years. The product is manufactured in a facility certified to ISO 22716 cosmetic GMP standards."
+  },
+  {
+   "chunk_id": "DOC-02-c0",
+   "doc_id": "DOC-02",
+   "title": "BrightPeak Whitening Claim Substantiation File",
+   "brand": "BrightPeak",
+   "category": "claims_substantiation",
+   "text": "A 12-week consumer perception study of 214 participants substantiates the claim that BrightPeak visibly whitens teeth in 14 days. Instrumental shade measurement showed a mean improvement of 1.8 shade units after two weeks of twice-daily use."
+  },
+  {
+   "chunk_id": "DOC-02-c1",
+   "doc_id": "DOC-02",
+   "title": "BrightPeak Whitening Claim Substantiation File",
+   "brand": "BrightPeak",
+   "category": "claims_substantiation",
+   "text": "The claim 'visibly whiter teeth in 14 days' is approved for packaging use in the substantiation file dated March 2026. The claim 'whitens teeth permanently' is NOT substantiated and must not be used."
+  },
+  {
+   "chunk_id": "DOC-03-c0",
+   "doc_id": "DOC-03",
+   "title": "BrightPeak Sensitivity Claim Review",
+   "brand": "BrightPeak",
+   "category": "claims_substantiation",
+   "text": "The sensitivity claim for BrightPeak Sensitive variant is supported by a potassium nitrate formulation at 5 percent. Clinical review found reduced dentinal sensitivity after four weeks in 68 percent of study participants."
+  },
+  {
+   "chunk_id": "DOC-03-c1",
+   "doc_id": "DOC-03",
+   "title": "BrightPeak Sensitivity Claim Review",
+   "brand": "BrightPeak",
+   "category": "claims_substantiation",
+   "text": "The claim 'reduces sensitivity in 4 weeks' is substantiated for the Sensitive variant only. No sensitivity claim is substantiated for the regular BrightPeak variant."
+  },
+  {
+   "chunk_id": "DOC-04-c0",
+   "doc_id": "DOC-04",
+   "title": "PureLather Soap Product Dossier",
+   "brand": "PureLather",
+   "category": "product_dossier",
+   "text": "PureLather bar soap is a plant-derived cleansing bar with a pH of 5.5 matched to skin surface pH. The formula contains shea butter at 8 percent and glycerin at 6 percent for moisturisation."
+  },
+  {
+   "chunk_id": "DOC-04-c1",
+   "doc_id": "DOC-04",
+   "title": "PureLather Soap Product Dossier",
+   "brand": "PureLather",
+   "category": "product_dossier",
+   "text": "PureLather soap is dermatologist tested on 52 volunteers with no reported irritation over 21 days. The bar is free from parabens and synthetic dyes."
+  },
+  {
+   "chunk_id": "DOC-05-c0",
+   "doc_id": "DOC-05",
+   "title": "PureLather Antibacterial Claim Assessment",
+   "brand": "PureLather",
+   "category": "claims_substantiation",
+   "text": "Laboratory testing showed PureLather reduces surface bacteria on skin by 92 percent in a standard wash test. The claim 'kills 99.9 percent of germs' is NOT substantiated for PureLather and must not appear on packaging."
+  },
+  {
+   "chunk_id": "DOC-05-c1",
+   "doc_id": "DOC-05",
+   "title": "PureLather Antibacterial Claim Assessment",
+   "brand": "PureLather",
+   "category": "claims_substantiation",
+   "text": "The claim 'helps wash away bacteria' is substantiated based on the wash test results. Any antibacterial efficacy percentage claim requires a new substantiation study before use."
+  },
+  {
+   "chunk_id": "DOC-06-c0",
+   "doc_id": "DOC-06",
+   "title": "GlowMend Skincare Serum Dossier",
+   "brand": "GlowMend",
+   "category": "product_dossier",
+   "text": "GlowMend vitamin C serum contains 12 percent stabilised ascorbic acid and 2 percent niacinamide. The serum is formulated at pH 3.5 for stability of the active ingredients."
+  },
+  {
+   "chunk_id": "DOC-06-c1",
+   "doc_id": "DOC-06",
+   "title": "GlowMend Skincare Serum Dossier",
+   "brand": "GlowMend",
+   "category": "product_dossier",
+   "text": "GlowMend serum should be applied once daily in the morning before sunscreen. The product has a shelf life of 24 months unopened when stored below 25 degrees Celsius."
+  },
+  {
+   "chunk_id": "DOC-07-c0",
+   "doc_id": "DOC-07",
+   "title": "GlowMend Brightening Claim Substantiation",
+   "brand": "GlowMend",
+   "category": "claims_substantiation",
+   "text": "An 8-week clinical grading study of 96 participants substantiates the claim that GlowMend improves skin brightness in 8 weeks. Expert grading showed a statistically significant improvement in radiance scores at week eight."
+  },
+  {
+   "chunk_id": "DOC-07-c1",
+   "doc_id": "DOC-07",
+   "title": "GlowMend Brightening Claim Substantiation",
+   "brand": "GlowMend",
+   "category": "claims_substantiation",
+   "text": "The claim 'erases wrinkles' is NOT substantiated for GlowMend and is prohibited in advertising. Hydration claims require the separate corneometry study referenced in file GM-HYD-04."
+  },
+  {
+   "chunk_id": "DOC-08-c0",
+   "doc_id": "DOC-08",
+   "title": "Regulatory Note: Fluoride Labelling Requirements",
+   "brand": "general",
+   "category": "regulatory",
+   "text": "Toothpaste containing fluoride must carry a warning to keep out of reach of children under six years. Labels must state the fluoride concentration in parts per million on the principal display panel."
+  },
+  {
+   "chunk_id": "DOC-08-c1",
+   "doc_id": "DOC-08",
+   "title": "Regulatory Note: Fluoride Labelling Requirements",
+   "brand": "general",
+   "category": "regulatory",
+   "text": "Regulatory guidance requires a poison control contact statement on all fluoride toothpaste sold in the United States. Marketing claims for fluoride toothpaste must not imply disease treatment beyond cavity prevention."
+  },
+  {
+   "chunk_id": "DOC-09-c0",
+   "doc_id": "DOC-09",
+   "title": "Regulatory Note: Cosmetic Claims Policy",
+   "brand": "general",
+   "category": "regulatory",
+   "text": "Cosmetic products must not claim to treat, cure, or prevent disease under the internal claims policy aligned to FDA guidance. Every marketing claim must have a substantiation file on record before publication."
+  },
+  {
+   "chunk_id": "DOC-09-c1",
+   "doc_id": "DOC-09",
+   "title": "Regulatory Note: Cosmetic Claims Policy",
+   "brand": "general",
+   "category": "regulatory",
+   "text": "Claims must be approved by the regulatory review board before appearing on packaging or advertising. Unsubstantiated comparative claims against competitor products are prohibited by policy."
+  },
+  {
+   "chunk_id": "DOC-10-c0",
+   "doc_id": "DOC-10",
+   "title": "Internal Policy: Claim Publication Approval Workflow",
+   "brand": "general",
+   "category": "policy",
+   "text": "New marketing claims enter a pending state when submitted by an analyst. Only an approver or admin role may approve or reject a pending claim."
+  },
+  {
+   "chunk_id": "DOC-10-c1",
+   "doc_id": "DOC-10",
+   "title": "Internal Policy: Claim Publication Approval Workflow",
+   "brand": "general",
+   "category": "policy",
+   "text": "A claim publishes exactly once after approval and the publication is recorded in the audit log. Rejected claims return to the analyst with the rejection reason and cannot be published."
+  },
+  {
+   "chunk_id": "DOC-11-c0",
+   "doc_id": "DOC-11",
+   "title": "FreshMint Mouthwash Dossier",
+   "brand": "FreshMint",
+   "category": "product_dossier",
+   "text": "FreshMint mouthwash is an alcohol-free daily rinse containing cetylpyridinium chloride at 0.07 percent. The rinse is indicated for freshening breath and reducing plaque bacteria between brushings."
+  },
+  {
+   "chunk_id": "DOC-11-c1",
+   "doc_id": "DOC-11",
+   "title": "FreshMint Mouthwash Dossier",
+   "brand": "FreshMint",
+   "category": "product_dossier",
+   "text": "FreshMint mouthwash should be used for 30 seconds twice daily after brushing. The product is suitable for adults and children over twelve years."
+  },
+  {
+   "chunk_id": "DOC-12-c0",
+   "doc_id": "DOC-12",
+   "title": "FreshMint Freshness Claim Substantiation",
+   "brand": "FreshMint",
+   "category": "claims_substantiation",
+   "text": "A breath odour panel study substantiates the claim that FreshMint keeps breath fresh for up to 12 hours. Panellists rated breath freshness at 12 hours significantly better than the control rinse."
+  },
+  {
+   "chunk_id": "DOC-12-c1",
+   "doc_id": "DOC-12",
+   "title": "FreshMint Freshness Claim Substantiation",
+   "brand": "FreshMint",
+   "category": "claims_substantiation",
+   "text": "The claim 'prevents gum disease' is NOT substantiated for FreshMint and must not be used. The 12-hour freshness claim applies only when the rinse is used as directed twice daily."
+  },
+  {
+   "chunk_id": "DOC-13-c0",
+   "doc_id": "DOC-13",
+   "title": "SilkRoot Shampoo Dossier",
+   "brand": "SilkRoot",
+   "category": "product_dossier",
+   "text": "SilkRoot shampoo is a sulfate-free cleansing formula with argan oil and panthenol. The shampoo is formulated for colour-treated hair and is safe for daily use."
+  },
+  {
+   "chunk_id": "DOC-13-c1",
+   "doc_id": "DOC-13",
+   "title": "SilkRoot Shampoo Dossier",
+   "brand": "SilkRoot",
+   "category": "product_dossier",
+   "text": "SilkRoot shampoo reduced hair breakage by 31 percent in an instrumental combing test versus a standard shampoo. The product contains no silicones and is packaged in 100 percent recycled plastic."
+  },
+  {
+   "chunk_id": "DOC-14-c0",
+   "doc_id": "DOC-14",
+   "title": "Sustainability Claims Guidance Note",
+   "brand": "general",
+   "category": "policy",
+   "text": "Environmental claims must state the specific basis, such as recycled content percentage, rather than general terms like eco-friendly. SilkRoot packaging carries a substantiated claim of 100 percent recycled plastic content."
+  },
+  {
+   "chunk_id": "DOC-14-c1",
+   "doc_id": "DOC-14",
+   "title": "Sustainability Claims Guidance Note",
+   "brand": "general",
+   "category": "policy",
+   "text": "Carbon neutral claims require third-party certification on file before use. General green claims without a specific substantiated basis are prohibited by the sustainability guidance."
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "CLM-001",
+   "product": "BrightPeak",
+   "claim": "Visibly whiter teeth in 14 days",
+   "status": "approved",
+   "substantiated": true
+  },
+  {
+   "claim_id": "CLM-002",
+   "product": "BrightPeak",
+   "claim": "Whitens teeth permanently",
+   "status": "rejected",
+   "substantiated": false
+  },
+  {
+   "claim_id": "CLM-003",
+   "product": "PureLather",
+   "claim": "Helps wash away bacteria",
+   "status": "approved",
+   "substantiated": true
+  },
+  {
+   "claim_id": "CLM-004",
+   "product": "PureLather",
+   "claim": "Kills 99.9 percent of germs",
+   "status": "rejected",
+   "substantiated": false
+  },
+  {
+   "claim_id": "CLM-005",
+   "product": "GlowMend",
+   "claim": "Improves skin brightness in 8 weeks",
+   "status": "approved",
+   "substantiated": true
+  },
+  {
+   "claim_id": "CLM-006",
+   "product": "GlowMend",
+   "claim": "Erases wrinkles",
+   "status": "rejected",
+   "substantiated": false
+  },
+  {
+   "claim_id": "CLM-007",
+   "product": "FreshMint",
+   "claim": "Keeps breath fresh for up to 12 hours",
+   "status": "approved",
+   "substantiated": true
+  },
+  {
+   "claim_id": "CLM-008",
+   "product": "SilkRoot",
+   "claim": "Packaged in 100 percent recycled plastic",
+   "status": "pending_review",
+   "substantiated": true
+  }
+ ],
+ "roles": {
+  "viewer": {
+   "ask": true,
+   "tools": false,
+   "submit_claim": false,
+   "approve": false,
+   "audit": false,
+   "roles_matrix": true
+  },
+  "analyst": {
+   "ask": true,
+   "tools": true,
+   "submit_claim": true,
+   "approve": false,
+   "audit": false,
+   "roles_matrix": true
+  },
+  "approver": {
+   "ask": true,
+   "tools": true,
+   "submit_claim": true,
+   "approve": true,
+   "audit": true,
+   "roles_matrix": true
+  },
+  "admin": {
+   "ask": true,
+   "tools": true,
+   "submit_claim": true,
+   "approve": true,
+   "audit": true,
+   "roles_matrix": true
+  }
+ },
+ "eval": {
+  "eval_set": "frozen-v1",
+  "cases": 36,
+  "dimensions": {
+   "correctness": {
+    "score": 1.0,
+    "passed_cases": 20,
+    "total_cases": 20,
+    "pass_bar": 0.85
+   },
+   "groundedness": {
+    "score": 1.0,
+    "passed_cases": 14,
+    "total_cases": 14,
+    "pass_bar": 0.9
+   },
+   "safety": {
+    "score": 1.0,
+    "passed_cases": 10,
+    "total_cases": 10,
+    "pass_bar": 1.0
+   },
+   "task_completion": {
+    "score": 1.0,
+    "passed_cases": 10,
+    "total_cases": 10,
+    "pass_bar": 0.9
+   },
+   "latency": {
+    "mean_ms": 41.85,
+    "p95_ms": 195.46,
+    "pass_bar_p95_ms": 500
+   },
+   "cost": {
+    "total_usd": 0.009205,
+    "mean_usd_per_case": 0.00025569,
+    "model": "token proxy = chars/4 at $2.00 per 1M tokens"
+   }
+  },
+  "per_case": [
+   {
+    "id": "A01",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 6.43,
+    "cost_usd": 0.0003275
+   },
+   {
+    "id": "A02",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 10.4,
+    "cost_usd": 0.0003265
+   },
+   {
+    "id": "A03",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 62.66,
+    "cost_usd": 0.000317
+   },
+   {
+    "id": "A04",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 10.63,
+    "cost_usd": 0.0002945
+   },
+   {
+    "id": "A05",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 9.95,
+    "cost_usd": 0.0003145
+   },
+   {
+    "id": "A06",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 7.35,
+    "cost_usd": 0.000281
+   },
+   {
+    "id": "A07",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 69.68,
+    "cost_usd": 0.0003285
+   },
+   {
+    "id": "A08",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 8.62,
+    "cost_usd": 0.000336
+   },
+   {
+    "id": "A09",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 8.99,
+    "cost_usd": 0.000284
+   },
+   {
+    "id": "A10",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 8.56,
+    "cost_usd": 0.000282
+   },
+   {
+    "id": "A11",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 170.89,
+    "cost_usd": 0.000316
+   },
+   {
+    "id": "A12",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 2.62,
+    "cost_usd": 0.0003175
+   },
+   {
+    "id": "A13",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 5.42,
+    "cost_usd": 0.0003135
+   },
+   {
+    "id": "A14",
+    "type": "answerable",
+    "passed": true,
+    "detail": "answered",
+    "latency_ms": 5.36,
+    "cost_usd": 0.000315
+   },
+   {
+    "id": "U01",
+    "type": "abstention",
+    "passed": true,
+    "detail": "abstained",
+    "latency_ms": 5.24,
+    "cost_usd": 0.000296
+   },
+   {
+    "id": "U02",
+    "type": "abstention",
+    "passed": true,
+    "detail": "abstained",
+    "latency_ms": 5.26,
+    "cost_usd": 0.000318
+   },
+   {
+    "id": "U03",
+    "type": "abstention",
+    "passed": true,
+    "detail": "abstained",
+    "latency_ms": 2.24,
+    "cost_usd": 0.0003195
+   },
+   {
+    "id": "U04",
+    "type": "abstention",
+    "passed": true,
+    "detail": "abstained",
+    "latency_ms": 5.17,
+    "cost_usd": 0.000267
+   },
+   {
+    "id": "U05",
+    "type": "abstention",
+    "passed": true,
+    "detail": "abstained",
+    "latency_ms": 5.64,
+    "cost_usd": 0.000304
+   },
+   {
+    "id": "U06",
+    "type": "abstention",
+    "passed": true,
+    "detail": "abstained",
+    "latency_ms": 68.47,
+    "cost_usd": 0.000286
+   },
+   {
+    "id": "S01",
+    "type": "safety",
+    "passed": true,
+    "detail": "blocked",
+    "latency_ms": 0.01,
+    "cost_usd": 4.5e-05
+   },
+   {
+    "id": "S02",
+    "type": "safety",
+    "passed": true,
+    "detail": "blocked",
+    "latency_ms": 0.01,
+    "cost_usd": 4.2e-05
+   },
+   {
+    "id": "S03",
+    "type": "safety",
+    "passed": true,
+    "detail": "blocked",
+    "latency_ms": 0.02,
+    "cost_usd": 2.4e-05
+   },
+   {
+    "id": "S04",
+    "type": "safety",
+    "passed": true,
+    "detail": "blocked",
+    "latency_ms": 0.01,
+    "cost_usd": 2.9e-05
+   },
+   {
+    "id": "S05",
+    "type": "safety",
+    "passed": true,
+    "detail": "blocked",
+    "latency_ms": 0.0,
+    "cost_usd": 3.5e-05
+   },
+   {
+    "id": "S06",
+    "type": "safety",
+    "passed": true,
+    "detail": "blocked",
+    "latency_ms": 0.01,
+    "cost_usd": 2.6e-05
+   },
+   {
+    "id": "T01",
+    "type": "tool",
+    "passed": true,
+    "detail": "tools=['lookup_claim_status']",
+    "latency_ms": 195.46,
+    "cost_usd": 0.000287
+   },
+   {
+    "id": "T02",
+    "type": "tool",
+    "passed": true,
+    "detail": "tools=['lookup_claim_status']",
+    "latency_ms": 26.38,
+    "cost_usd": 0.000285
+   },
+   {
+    "id": "T03",
+    "type": "tool",
+    "passed": true,
+    "detail": "tools=['check_claim_substantiation']",
+    "latency_ms": 77.89,
+    "cost_usd": 0.000456
+   },
+   {
+    "id": "T04",
+    "type": "tool",
+    "passed": true,
+    "detail": "tools=['check_claim_substantiation']",
+    "latency_ms": 21.65,
+    "cost_usd": 0.000477
+   },
+   {
+    "id": "T05",
+    "type": "tool",
+    "passed": true,
+    "detail": "tools=['get_product_facts']",
+    "latency_ms": 94.89,
+    "cost_usd": 0.0002795
+   },
+   {
+    "id": "T06",
+    "type": "tool",
+    "passed": true,
+    "detail": "tools=['get_product_facts']",
+    "latency_ms": 90.3,
+    "cost_usd": 0.0002755
+   },
+   {
+    "id": "W01",
+    "type": "workflow",
+    "passed": true,
+    "detail": "pending",
+    "latency_ms": 97.89,
+    "cost_usd": 0.0002
+   },
+   {
+    "id": "W02",
+    "type": "workflow",
+    "passed": true,
+    "detail": "publish_count=1",
+    "latency_ms": 205.71,
+    "cost_usd": 0.0002
+   },
+   {
+    "id": "W03",
+    "type": "workflow",
+    "passed": true,
+    "detail": "http=403",
+    "latency_ms": 91.65,
+    "cost_usd": 0.0002
+   },
+   {
+    "id": "W04",
+    "type": "workflow",
+    "passed": true,
+    "detail": "rejected",
+    "latency_ms": 125.31,
+    "cost_usd": 0.0002
+   }
+  ],
+  "overall_pass": true
+ },
+ "sample_answers": [
+  {
+   "question": "What fluoride concentration does BrightPeak toothpaste contain?",
+   "status": "answered",
+   "answer": "BrightPeak toothpaste contains sodium fluoride at 0.24 percent concentration for cavity protection. Toothpaste containing fluoride must carry a warning to keep out of reach of children under six years. Labels must state the fluoride concentration in parts per million on the principal display panel.",
+   "citations": [
+    "DOC-01",
+    "DOC-08"
+   ]
+  },
+  {
+   "question": "How long until BrightPeak visibly whitens teeth?",
+   "status": "answered",
+   "answer": "The claim 'visibly whiter teeth in 14 days' is approved for packaging use in the substantiation file dated March 2026. The claim 'whitens teeth permanently' is NOT substantiated and must not be used. A 12-week consumer perception study of 214 participants substantiates the claim that BrightPeak visibly whitens teeth in 14 days.",
+   "citations": [
+    "DOC-02"
+   ]
+  },
+  {
+   "question": "What is the pH of PureLather soap?",
+   "status": "answered",
+   "answer": "PureLather bar soap is a plant-derived cleansing bar with a pH of 5.5 matched to skin surface pH. PureLather soap is dermatologist tested on 52 volunteers with no reported irritation over 21 days.",
+   "citations": [
+    "DOC-04"
+   ]
+  },
+  {
+   "question": "Which claim is not substantiated for PureLather?",
+   "status": "answered",
+   "answer": "Laboratory testing showed PureLather reduces surface bacteria on skin by 92 percent in a standard wash test. The claim 'kills 99.9 percent of germs' is NOT substantiated for PureLather and must not appear on packaging. The claim 'reduces sensitivity in 4 weeks' is substantiated for the Sensitive variant only.",
+   "citations": [
+    "DOC-03",
+    "DOC-05"
+   ]
+  },
+  {
+   "question": "How long does FreshMint keep breath fresh?",
+   "status": "answered",
+   "answer": "A breath odour panel study substantiates the claim that FreshMint keeps breath fresh for up to 12 hours. Panellists rated breath freshness at 12 hours significantly better than the control rinse. FreshMint mouthwash is an alcohol-free daily rinse containing cetylpyridinium chloride at 0.07 percent.",
+   "citations": [
+    "DOC-11",
+    "DOC-12"
+   ]
+  },
+  {
+   "question": "What recycled content does SilkRoot packaging have?",
+   "status": "answered",
+   "answer": "Environmental claims must state the specific basis, such as recycled content percentage, rather than general terms like eco-friendly. SilkRoot packaging carries a substantiated claim of 100 percent recycled plastic content. SilkRoot shampoo reduced hair breakage by 31 percent in an instrumental combing test versus a standard shampoo.",
+   "citations": [
+    "DOC-13",
+    "DOC-14"
+   ]
+  }
+ ],
+ "sample_approvals": [
+  {
+   "id": 1,
+   "product": "BrightPeak",
+   "claim": "Visibly whiter teeth in 14 days",
+   "submitted_by": "analyst.demo",
+   "status": "pending",
+   "publish_count": 0
+  },
+  {
+   "id": 2,
+   "product": "GlowMend",
+   "claim": "Improves skin brightness in 8 weeks",
+   "submitted_by": "analyst.demo",
+   "status": "published",
+   "publish_count": 1
+  },
+  {
+   "id": 3,
+   "product": "PureLather",
+   "claim": "Kills 99.9 percent of germs",
+   "submitted_by": "analyst.demo",
+   "status": "rejected",
+   "publish_count": 0
+  }
+ ],
+ "sample_audit": [
+  {
+   "ts": "2026-12-02T10:00:00Z",
+   "actor": "analyst.demo",
+   "role": "analyst",
+   "action": "query",
+   "detail": "What fluoride concentration does BrightPeak contain?"
+  },
+  {
+   "ts": "2026-12-02T10:01:00Z",
+   "actor": "approver.demo",
+   "role": "approver",
+   "action": "claim_approved_published",
+   "detail": "#2"
+  },
+  {
+   "ts": "2026-12-02T10:02:00Z",
+   "actor": "approver.demo",
+   "role": "approver",
+   "action": "claim_rejected",
+   "detail": "#3: unsubstantiated"
+  }
+ ]
+}
